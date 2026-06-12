@@ -98,7 +98,7 @@ cd /storage/emulated/0/visor_cloud
 Guardar el archivo como:
 
 ```
-catamain.py
+main.py
 ```
 
 ---
@@ -106,7 +106,7 @@ catamain.py
 ## Ejecución
 
 ```bash
-python3 catamain.py
+python3 main.py
 ```
 
 En la primera ejecución se solicitará:
